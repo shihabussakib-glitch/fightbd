@@ -1,0 +1,6 @@
+<!doctype html><html lang="bn"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no,viewport-fit=cover"><title>ঢাকা ডুয়েল</title><link rel="stylesheet" href="css/style.css"></head><body>
+<main><canvas id="c" width="960" height="540"></canvas><div id="ui"></div><button id="pb" hidden>⏸</button></main>
+<div id="touch" hidden><div><button data-k="KeyA">◀</button><button data-k="KeyD">▶</button><button data-k="KeyW">লাফ</button><button data-k="KeyX">বসুন</button></div><div><button data-k="KeyS">ব্লক</button><button data-k="KeyI">সরুন</button><button data-k="KeyJ">ঘুষি</button><button data-k="KeyK">লাথি</button><button data-k="KeyL">বিশেষ</button></div></div>
+<div id="err" hidden></div>
+<script>onerror=(m)=>{const e=document.getElementById('err');e.hidden=false;e.textContent='গেম চালু করা যায়নি। পেজটি আবার লোড করুন। ('+m+')'}</script>
+<script src="js/game.js"></script></body></html>
